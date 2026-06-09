@@ -1,3 +1,4 @@
+import criaturas.*
 class Colonia {
     var area
     const criaturas = #{}
